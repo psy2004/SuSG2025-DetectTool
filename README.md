@@ -4,7 +4,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](LICENSE)
-[![Tests](https://img.shields.io/badge/Tests-47%20passed-brightgreen.svg)](tests/)
+
 
 **所选题目**：
 - **ID**：proj407

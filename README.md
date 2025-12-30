@@ -30,7 +30,50 @@
 
 
 ---
+## 仓库整体结构
+```
+SuSG2025-DetectTool/
+├── .gitattributes             # Git属性配置（换行符规范）
+├── .gitignore                 # Git忽略规则
+├── LICENSE                    # GPL-3.0开源许可证
+├── LICENSE.docs               # 文档许可证（CC BY-SA 4.0）
+├── README.md                  # 项目说明文档
+├── pyproject.toml             # Python项目配置文件
+├── pytest.ini                 # Pytest测试配置
+├── configs/                   # 配置文件目录
+│   └── rules.yaml             # 检测规则配置
+├── docs/                      # 文档目录
+│   └── Design.pdf             # 项目设计文档
+├── examples/                  # 示例文件目录
+│   └── logs/                  # 示例日志文件
+│       ├── README.md          # 示例日志说明
+│       ├── sample.log         # 基础示例日志
+│       ├── oom_storm.log      # OOM风暴场景
+│       ├── kernel_panic_full.log  # 完整Panic堆栈
+│       ├── deadlock_scenario.log  # 死锁场景
+│       ├── mixed_production.log   # 生产环境混合日志
+│       └── filesystem_errors.log  # 文件系统错误集合
+├── src/                       # 源代码目录
+│   └── detecttool/            # 主程序包
+│       ├── __init__.py        # 包初始化
+│       ├── cli.py             # 命令行接口
+│       ├── config.py          # 配置加载模块
+│       ├── engine.py          # 核心检测引擎
+│       └── sources/           # 数据源模块
+│           ├── __init__.py    # 包初始化
+│           └── file_follow.py # 文件跟踪模块
+└── tests/                     # 测试目录
+    ├── __init__.py            # 包初始化
+    ├── README.md              # 测试说明文档
+    ├── conftest.py            # Pytest配置和fixtures
+    ├── test_cli.py            # CLI命令测试
+    ├── test_engine.py         # 核心引擎测试
+    ├── test_stats.py          # 统计功能测试
+    └── fixtures/              # 测试数据
+        └── test.log           # 测试用日志文件
+```
 
+---
 ## 功能特性
 
 ### 基础功能

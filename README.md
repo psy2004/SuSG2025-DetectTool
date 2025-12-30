@@ -5,12 +5,14 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/Tests-47%20passed-brightgreen.svg)](tests/)
+
 **所选题目**：
 - **ID**：proj407
 - **内容**：设计一个操作系统异常信息检测工具
 
 **演示视频**：
 链接: https://pan.baidu.com/s/1QeAtJyTJ-2CZ2lF6zhaw9A?pwd=xcni 提取码: xcni
+
 **项目设计文档**:
 在本项目的docs文件夹下，[Design.pdf](docs/Design.pdf) 描述详细的设计思路、架构图及实现原理等。
 
